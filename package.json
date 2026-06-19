@@ -20,7 +20,7 @@
   "license": "MIT",
   "dependencies": {
     "msgpack5": "^6.0.2",
-    "protobufjs": "^7.4.0"
+    "protobufjs": "^7.6.3"
   },
   "devDependencies": {}
 }
